@@ -1,0 +1,69 @@
+.login-sector {
+  background-color: lightgrey;
+  height: 100vh;
+}
+
+#email,
+#password {
+  font-size: small;
+  padding: 5px 20px;
+}
+
+#button {
+  color: gray;
+  padding: 5px 20px;
+  font-size: small;
+}
+
+a,
+p {
+  font-size: x-small;
+  color: gray;
+  text-decoration: none;
+}
+
+p a {
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+p {
+    font-weight: 600;
+}
+
+.form-group input.is-invalid {
+  border-color: #dc3545;
+}
+
+.invalid-feedback {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  font-size: 0.875em;
+  color: #dc3545;
+}
+
+.alert {
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+}
+
+.alert-danger {
+  color: #721c24;
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+}
+
+.alert-success {
+  color: #155724;
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
